@@ -136,6 +136,7 @@ Priority uses a 1–5 scale, where 5 is the highest. The two problems added toda
 | 4 | CN | 646. 最长数对链 | [Java](src/main/java/com/github/weitianyi1993/coding/leetcode/cn/MaximumLengthOfPairChain.java) · [LeetCode](https://leetcode.cn/problems/maximum-length-of-pair-chain/) |
 | 5 | CN | 870. 优势洗牌 | [Java](src/main/java/com/github/weitianyi1993/coding/leetcode/cn/AdvantageShuffle.java) · [LeetCode](https://leetcode.cn/problems/advantage-shuffle/) |
 | 2 | CN | 881. 救生艇 | [Java](src/main/java/com/github/weitianyi1993/coding/leetcode/cn/BoatsToSavePeople.java) · [LeetCode](https://leetcode.cn/problems/boats-to-save-people/) |
+| 2 | CN | 2592. 最大化数组的伟大值 | [Java](src/main/java/com/github/weitianyi1993/coding/leetcode/cn/MaximizeGreatnessOfAnArray.java) · [LeetCode](https://leetcode.cn/problems/maximize-greatness-of-an-array/) |
 | 4 | CN | 2982. 找出出现至少三次的最长特殊子字符串 II | [Java](src/main/java/com/github/weitianyi1993/coding/leetcode/cn/FindLongestSpecialSubstringThatOccursThriceII.java) · [LeetCode](https://leetcode.cn/problems/find-longest-special-substring-that-occurs-thrice-ii/) |
 | 2 | CN | 2187. 完成旅途的最少时间 | [Java](src/main/java/com/github/weitianyi1993/coding/leetcode/cn/MinimumTimeToCompleteTrips.java) · [LeetCode](https://leetcode.cn/problems/minimum-time-to-complete-trips/) |
 | 2 | CN | 1011. 在 D 天内送达包裹的能力 | [Java](src/main/java/com/github/weitianyi1993/coding/leetcode/cn/CapacityToShipPackagesWithinDDays.java) · [LeetCode](https://leetcode.cn/problems/capacity-to-ship-packages-within-d-days/) |
